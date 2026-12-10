@@ -27,6 +27,10 @@ Mobile App Starter Kit (MSK) brings a comprehensive Figma component library, reu
 - **Accessibility:** the published system targets WCAG 2.1 Level AA, with dedicated accessibility guidance.
 - **Mobile-first development:** built around React Native, Expo, NativeWind and TypeScript.
 
+## Design approach
+
+Created by Jules Conway at Studio Hola, the Mobile App Starter Kit focuses on translating a reusable mobile design language from Figma into native application interfaces. My design work centres on token mapping, component variants, appearance modes and documented interaction patterns. The companion implementation builds on the open-source React Native Reusables ecosystem.
+
 ## Explore the system
 
 | Section | What you'll find |
