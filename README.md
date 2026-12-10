@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://framerusercontent.com/images/NqqCh6bDLTUfCl7aScX5N4d5JkE.jpg?scale-down-to=2048" alt="Mobile App Starter Kit design system showcase" width="100%">
+<img src="https://raw.githubusercontent.com/hellojulian/mobile-starter-kit/main/readme-images/banner-rounded.svg" alt="Mobile App Starter Kit design system showcase" width="100%">
 
 # Mobile App Starter Kit
 
